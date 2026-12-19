@@ -19,6 +19,9 @@ It only works with an activated account. The phone must be protected by a code, 
 itself. If you lose the phone, tell the administrator: its data is erased the next time it
 reaches the network.
 
+**Getting started**, on the home screen, recalls how to use the schedule, appointments, check-in,
+the care file and offline mode.
+
 ## Offer your availability
 
 In **My schedule and area**:
