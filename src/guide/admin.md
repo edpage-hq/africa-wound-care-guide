@@ -1,4 +1,10 @@
+<script setup>
+import { withBase } from 'vitepress';
+</script>
+
 # Guide de l'administrateur
+
+Les captures montrent des données fictives.
 
 La console est réservée aux administrateurs d'un pays : chacun ne voit que le sien. La connexion
 demande un second facteur (code reçu par e-mail, application d'authentification ou clé d'accès).
@@ -28,6 +34,10 @@ Toute lecture d'un contenu médical est journalisée.
 - **Exports comptables** : téléchargez le journal d'écritures ou les transactions, ou créez un
   jeton d'accès en lecture. Le jeton n'est affiché qu'une fois.
 
+<p>
+  <img :src="withBase('/images/app/console-exports-fr.png')" alt="Exports comptables" width="640" />
+</p>
+
 ## Suivi
 
 - **Notations** : les notes laissées par les patients et les praticiens.
@@ -42,4 +52,12 @@ Toute lecture d'un contenu médical est journalisée.
   validation du comité médical.
 - **Messages du site** : les messages du formulaire de contact.
 
+<p>
+  <img :src="withBase('/images/app/console-content-fr.png')" alt="Contenus du site" width="640" />
+</p>
+
 Voir aussi les [réglages](./settings).
+
+<p>
+  <img :src="withBase('/images/app/console-settings-fr.png')" alt="Réglages du pays" width="640" />
+</p>

@@ -1,4 +1,10 @@
+<script setup>
+import { withBase } from 'vitepress';
+</script>
+
 # Administrator guide
+
+Screenshots show made-up data.
 
 The console is reserved to the administrators of a country: each sees only their own. Signing in
 requires a second factor (a code by e-mail, an authenticator app or a passkey). Every read of
@@ -30,6 +36,10 @@ Menu names below are given as the console shows them in English.
 - **Accounting exports**: download the journal or the transactions, or create a read token. The
   token is shown once.
 
+<p>
+  <img :src="withBase('/images/app/console-exports-en.png')" alt="Accounting exports" width="640" />
+</p>
+
 ## Follow-up
 
 - **Ratings**: what patients and practitioners left.
@@ -44,4 +54,12 @@ Menu names below are given as the console shows them in English.
   committee.
 - **Website messages**: what the contact form received.
 
+<p>
+  <img :src="withBase('/images/app/console-content-en.png')" alt="Site content" width="640" />
+</p>
+
 See also the [settings](./settings).
+
+<p>
+  <img :src="withBase('/images/app/console-settings-en.png')" alt="Country settings" width="640" />
+</p>
