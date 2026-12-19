@@ -1,0 +1,64 @@
+# Practitioner guide
+
+## Register and get activated
+
+Registration is on the website, in the **candidate space**:
+
+1. Fill in your profile: country of practice, profession, registration number with your order
+   and, when asked, the level you declare.
+2. Upload the required documents (diploma, liability insurance…), then send your file.
+3. Once the documents are checked, take the **admission test**. It is timed. If you fail,
+   resources cover what you missed and you can take it again after a delay.
+4. After approval, **sign the agreement**: your practitioner account becomes active.
+
+A rejected file comes with a reason: correct it and send it again.
+
+## The Practitioner app
+
+It only works with an activated account. The phone must be protected by a code, and the app locks
+itself. If you lose the phone, tell the administrator: its data is erased the next time it
+reaches the network.
+
+## Offer your availability
+
+In **My schedule and area**:
+
+- choose **At home**, **At my office** or both;
+- give your position, then how far you travel (home) or your office address, and **Save**;
+- add your slots. Each slot takes one appointment; a booked slot cannot be removed.
+
+Without slots, no patient can book you.
+
+## Answer requests
+
+**My appointments** lists the requests. **Accept** or **Decline** before the limit shown; without
+an answer, the request goes to another practitioner. The patient's address appears only after you
+accept. Before the care, read the attached prescription and the warning signs answers.
+
+You can suggest a new date or cancel, with a reason.
+
+## On site
+
+1. **Record the visit** with the patient's six-digit code.
+2. Fill in the **care file**: new wound or observation, photos (with the patient's consent),
+   report and prescriptions.
+3. **Signing** a document freezes it: only a new version corrects it.
+4. **Finish the care**.
+
+On a serious sign, **Report an urgent case**: the patient gets the instruction to go to the emergency
+room. Report lateness or an absence from the appointment.
+
+## Without network
+
+The visit, wounds, photos, reports and prescriptions can be entered offline: they are encrypted on
+the phone and sent when the network returns. The number of entries waiting stays on screen.
+Accepting a request or reading your payments needs a connection.
+
+- Open your appointments before leaving: the app then keeps what the visit needs.
+- Sending happens while the app is open.
+- A prescription written offline can only be verified once sent.
+- A refused or conflicting entry is listed under **Entries to check**.
+
+## Earnings
+
+**My earnings** shows what you are owed, the payouts and each share, commission deducted.

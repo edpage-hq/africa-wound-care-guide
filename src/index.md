@@ -1,28 +1,27 @@
 ---
-# https://vitepress.dev/reference/default-theme-home-page
 layout: home
 
 hero:
-  name: Docs
-  text: Documentation
-  tagline: Starter de documentation.
+  name: Afrique Plaie
+  text: Guides d'utilisation
+  tagline: Soins de plaies à domicile ou au cabinet.
   image:
     light: /images/home.svg
     dark: /images/home-reverse.svg
-    alt: Docs
+    alt: Afrique Plaie
   actions:
     - theme: brand
-      text: Commencer →
-      link: /guide/getting-started
+      text: Guide du patient →
+      link: /guide/patient
 
 features:
-  - icon: 🌍
-    title: Multilingue
-    details: Contenu français (racine) et anglais (/en/) prêts à l'emploi, avec recherche traduite dans chaque langue.
-  - icon: 🔎
-    title: Recherche locale
-    details: Recherche plein texte intégrée, sans service externe à configurer.
-  - icon: 🚀
-    title: CI prête à l'emploi
-    details: Lint et build vérifiés automatiquement sur chaque pull request via les workflows réutilisables edpage-hq.
+  - title: Patient
+    details: Demander un soin, payer, suivre ses rendez-vous et lire son dossier.
+    link: /guide/patient
+  - title: Praticien
+    details: S'inscrire, proposer ses créneaux, réaliser et documenter les soins.
+    link: /guide/practitioner
+  - title: Administrateur
+    details: Vérifier les praticiens, traiter les demandes et les litiges, régler la plateforme.
+    link: /guide/admin
 ---

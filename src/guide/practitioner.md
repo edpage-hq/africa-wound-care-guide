@@ -1,0 +1,69 @@
+# Guide du praticien
+
+## S'inscrire et être activé
+
+L'inscription se fait sur le site, dans l'**espace candidat** :
+
+1. Renseignez votre profil : pays d'exercice, qualité, numéro d'inscription à l'ordre et, s'il est
+   demandé, niveau déclaré.
+2. Déposez les pièces demandées (diplôme, assurance de responsabilité civile…), puis **Envoyer mon
+   dossier**.
+3. Après vérification des pièces, passez le **test d'admission**. Il est chronométré. En cas
+   d'échec, des ressources ciblent les domaines manqués et vous pouvez le repasser après un délai.
+4. Après validation, **signez la convention** : votre compte praticien devient actif.
+
+Un dossier refusé porte un motif : corrigez-le et renvoyez-le.
+
+## L'application Praticien
+
+Elle n'est utilisable qu'avec un compte activé. Elle exige que le téléphone soit protégé par un
+code, et se verrouille d'elle-même. Si vous perdez le téléphone, prévenez l'administrateur : ses
+données sont effacées à son prochain contact avec le réseau.
+
+## Proposer ses disponibilités
+
+Dans **Mon agenda et ma zone** :
+
+- choisissez **À domicile**, **À mon cabinet** ou les deux ;
+- indiquez votre position, puis la distance que vous parcourez (domicile) ou l'adresse du cabinet,
+  et **Enregistrer** ;
+- ajoutez vos créneaux. Chaque créneau reçoit un seul rendez-vous ; un créneau réservé ne se
+  retire pas.
+
+Sans créneau, aucun patient ne peut vous réserver.
+
+## Répondre aux demandes
+
+**Mes rendez-vous** liste les demandes. **Accepter** ou **Refuser** avant la limite affichée ;
+sans réponse, la demande est confiée à un autre praticien. L'adresse du patient n'apparaît
+qu'après votre acceptation. Avant le soin, consultez l'ordonnance jointe et les réponses aux
+signes d'alerte.
+
+Vous pouvez proposer une nouvelle date ou annuler, avec un motif.
+
+## Sur place
+
+1. **Enregistrer la présence** avec le code à six chiffres du patient.
+2. Remplissez le **Dossier de soins** : nouvelle plaie ou observation, photos (avec le
+   consentement du patient), rapport et ordonnances.
+3. **Signer** un document le fige : seule une nouvelle version le corrige.
+4. **Terminer le soin**.
+
+En cas de signe grave, **Signaler un cas urgent** envoie au patient la consigne de se rendre aux
+urgences. Un retard ou une absence se signale depuis le rendez-vous.
+
+## Sans réseau
+
+La présence, les plaies, les photos, les rapports et les ordonnances se saisissent hors ligne :
+ils sont chiffrés sur le téléphone et envoyés au retour du réseau. Le nombre de saisies en attente
+reste affiché. Accepter une demande ou consulter vos paiements exige une connexion.
+
+- Ouvrez vos rendez-vous avant de partir : l'application garde alors ce qu'il faut pour la visite.
+- L'envoi se fait application ouverte.
+- Une ordonnance écrite hors ligne n'est vérifiable qu'après son envoi.
+- Une saisie refusée ou en conflit est signalée dans **Saisies à vérifier**.
+
+## Reversements
+
+**Mes reversements** affiche le montant à reverser, les versements et le détail de chaque part,
+commission déduite.

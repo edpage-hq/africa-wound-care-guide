@@ -1,9 +1,4 @@
----
-layout: doc
----
-
 # About
 
-This site is generated with [VitePress](https://vitepress.dev) from the **edpage-hq** organization's `guide-starter`.
-
-It serves as the base for any new documentation site: content structure, theme, local search and CI are already in place — all that's left is to replace this example content with the project's actual documentation.
+Africa Wound Care connects patients with caregivers for wound care. These guides do not replace
+medical advice. In an emergency, contact the emergency services.
