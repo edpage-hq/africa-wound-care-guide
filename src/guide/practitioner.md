@@ -24,7 +24,8 @@ Un dossier refusé porte un motif : corrigez-le et renvoyez-le.
 
 Elle n'est utilisable qu'avec un compte activé. Elle exige que le téléphone soit protégé par un
 code, et se verrouille d'elle-même. Si vous perdez le téléphone, prévenez l'administrateur : ses
-données sont effacées à son prochain contact avec le réseau.
+données sont effacées à son prochain contact avec le réseau, même si vous avez déjà changé votre mot
+de passe.
 
 **Prise en main**, sur l'accueil, rappelle comment utiliser l'agenda, les rendez-vous, la présence, le
 dossier de soins et le mode hors ligne.
@@ -79,7 +80,11 @@ reste affiché. Accepter une demande ou consulter vos paiements exige une connex
 - Ouvrez vos rendez-vous avant de partir : l'application garde alors ce qu'il faut pour la visite.
 - L'envoi se fait application ouverte.
 - Une ordonnance écrite hors ligne n'est vérifiable qu'après son envoi.
-- Une saisie refusée ou en conflit est signalée dans **Saisies à vérifier**.
+- Une saisie refusée est signalée dans **Saisies à vérifier**, avec la raison. Vous pouvez la relire,
+  la **Corriger**, la **Renvoyer** ou la **Supprimer**. Après un mauvais code de présence, corrigez le
+  code : l'heure d'arrivée est gardée, et les documents de la visite partent ensuite.
+- Si rien ne part, le bandeau dit pourquoi : réseau, erreur du serveur ou accès suspendu. Vos saisies
+  restent sur le téléphone.
 
 ## Reversements
 

@@ -51,7 +51,8 @@ paiements** donne le suivi et les reçus. Un solde dû se règle avant toute nou
 ## Le jour du soin
 
 Ouvrez le rendez-vous et donnez le **code de présence** au praticien à son arrivée. Ne le donnez
-qu'à ce moment-là.
+qu'à ce moment-là. Il s'affiche aussi sans réseau, si vous avez ouvert l'application avec une connexion
+après la confirmation du rendez-vous.
 
 ## Annuler ou reporter
 
