@@ -3,11 +3,11 @@ import type { DefaultTheme, LocaleInterface, NavType, SidebarItemType } from '@v
 export const en: LocaleInterface = {
   lang: 'en',
   label: 'English',
-  description: 'Documentation starter.',
+  description: 'Africa Wound Care user guides.',
 
   themeConfig: {
     nav: nav(),
-    siteTitle: 'Documentation',
+    siteTitle: 'Africa Wound Care',
 
     sidebar: {
       '/en/guide/': { base: '/en/guide/', items: sidebarGuide() },
@@ -24,7 +24,7 @@ function nav(): NavType {
     root: [
       {
         text: 'Read the documentation',
-        link: '/en/guide/getting-started',
+        link: '/en/guide/patient',
         activeMatch: '/en/guide/',
       },
       {
@@ -32,13 +32,13 @@ function nav(): NavType {
         items: [
           {
             text: 'Release notes',
-            link: 'https://github.com/edpage-hq/guide-starter/releases',
+            link: 'https://github.com/edpage-hq/africa-wound-care-guide/releases',
             target: '_blank',
             rel: 'noopener',
           },
           {
             text: 'Report a problem',
-            link: 'https://github.com/edpage-hq/guide-starter/issues',
+            link: 'https://github.com/edpage-hq/africa-wound-care-guide/issues',
             target: '_blank',
             rel: 'noopener',
           },
@@ -52,9 +52,14 @@ function nav(): NavType {
 function sidebarGuide(): SidebarItemType[] {
   return [
     {
-      text: 'Introduction',
+      text: 'Guides',
       collapsed: false,
-      items: [{ text: 'Getting started', link: 'getting-started' }],
+      items: [
+        { text: 'Patient', link: 'patient' },
+        { text: 'Practitioner', link: 'practitioner' },
+        { text: 'Administrator', link: 'admin' },
+        { text: 'Settings', link: 'settings' },
+      ],
     },
     {
       text: 'Others',

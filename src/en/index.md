@@ -1,28 +1,27 @@
 ---
-# https://vitepress.dev/reference/default-theme-home-page
 layout: home
 
 hero:
-  name: Docs
-  text: Documentation
-  tagline: Documentation starter.
+  name: Africa Wound Care
+  text: User guides
+  tagline: Wound care at home or at the practitioner's office.
   image:
     light: /images/home.svg
     dark: /images/home-reverse.svg
-    alt: Docs
+    alt: Africa Wound Care
   actions:
     - theme: brand
-      text: Getting started →
-      link: /en/guide/getting-started
+      text: Patient guide →
+      link: /en/guide/patient
 
 features:
-  - icon: 🌍
-    title: Multilingual
-    details: French (root) and English (/en/) content ready to go, with translated search in each language.
-  - icon: 🔎
-    title: Local search
-    details: Built-in full-text search, no external service to configure.
-  - icon: 🚀
-    title: CI out of the box
-    details: Lint and build checked automatically on every pull request via edpage-hq's reusable workflows.
+  - title: Patient
+    details: Ask for care, pay, follow your appointments and read your record.
+    link: /en/guide/patient
+  - title: Practitioner
+    details: Register, offer slots, give care and write it down.
+    link: /en/guide/practitioner
+  - title: Administrator
+    details: Check practitioners, handle requests and disputes, set up the platform.
+    link: /en/guide/admin
 ---

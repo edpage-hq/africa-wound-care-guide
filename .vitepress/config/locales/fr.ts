@@ -3,11 +3,11 @@ import type { DefaultTheme, LocaleInterface, NavType, SidebarItemType } from '@v
 export const fr: LocaleInterface = {
   lang: 'fr',
   label: 'Français',
-  description: 'Starter de documentation.',
+  description: "Guides d'utilisation d'Afrique Plaie.",
 
   themeConfig: {
     nav: nav(),
-    siteTitle: 'Documentation',
+    siteTitle: 'Afrique Plaie',
 
     sidebar: {
       '/guide/': { base: '/guide/', items: sidebarGuide() },
@@ -57,7 +57,7 @@ function nav(): NavType {
     root: [
       {
         text: 'Lire la documentation',
-        link: '/guide/getting-started',
+        link: '/guide/patient',
         activeMatch: '/guide/',
       },
       {
@@ -65,13 +65,13 @@ function nav(): NavType {
         items: [
           {
             text: 'Notes de version',
-            link: 'https://github.com/edpage-hq/guide-starter/releases',
+            link: 'https://github.com/edpage-hq/africa-wound-care-guide/releases',
             target: '_blank',
             rel: 'noopener',
           },
           {
             text: 'Signaler un problème',
-            link: 'https://github.com/edpage-hq/guide-starter/issues',
+            link: 'https://github.com/edpage-hq/africa-wound-care-guide/issues',
             target: '_blank',
             rel: 'noopener',
           },
@@ -85,9 +85,14 @@ function nav(): NavType {
 function sidebarGuide(): SidebarItemType[] {
   return [
     {
-      text: 'Introduction',
+      text: 'Guides',
       collapsed: false,
-      items: [{ text: 'Pour commencer', link: 'getting-started' }],
+      items: [
+        { text: 'Patient', link: 'patient' },
+        { text: 'Praticien', link: 'practitioner' },
+        { text: 'Administrateur', link: 'admin' },
+        { text: 'Réglages', link: 'settings' },
+      ],
     },
     {
       text: 'Autres',

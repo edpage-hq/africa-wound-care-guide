@@ -1,8 +1,10 @@
-# guide-starter
+# africa-wound-care-guide
 
 ## Description
 
-Starter repo for edpage-hq documentation sites. Provides a [VitePress](https://vitepress.dev) site with French/English content, local search, multi-version docs, a custom theme and CI already wired up — clone it to start a new docs project instead of scaffolding from scratch.
+User guides of Africa Wound Care (Afrique Plaie): patient, practitioner and administrator, in
+French and English. They describe what the apps and the console do today; business rules live in
+`africa-wound-care-docs`. No screenshots yet.
 
 ## Tech stack
 
