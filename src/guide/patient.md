@@ -1,4 +1,10 @@
+<script setup>
+import { withBase } from 'vitepress';
+</script>
+
 # Guide du patient
+
+Les captures montrent des données fictives.
 
 L'application Patient sert à demander un soin, à le payer et à suivre son dossier. Les délais et
 les montants sont fixés par pays : ceux qui s'appliquent à votre demande s'affichent dans
@@ -24,11 +30,17 @@ Dans votre profil :
 4. Indiquez votre position (**Utiliser ma position** ou **Chercher une adresse**) et, à domicile,
    un **repère** pour le praticien.
 5. Si vous avez une ordonnance, photographiez-la.
-6. Choisissez un praticien et un créneau. Le prix estimé comprend le déplacement.
+6. Choisissez un praticien et un créneau, dans la liste ou sur la carte lorsqu'elle est affichée. Le prix estimé comprend le déplacement.
 7. Lisez et acceptez les conditions d'utilisation du service, puis **Envoyer la demande**.
 
 La première consultation se fait en présentiel. Un pansement ou une autre prestation demande
 d'avoir déjà consulté sur la plateforme.
+
+<p class="shots">
+  <img :src="withBase('/images/app/patient-request-fr.png')" alt="Choix du service et du lieu" width="240" />
+  <img :src="withBase('/images/app/patient-practitioners-fr.png')" alt="Praticiens et créneaux proposés" width="240" />
+  <img :src="withBase('/images/app/patient-appointment-fr.png')" alt="Détail d'un rendez-vous confirmé" width="240" />
+</p>
 
 ## Payer
 

@@ -1,4 +1,10 @@
+<script setup>
+import { withBase } from 'vitepress';
+</script>
+
 # Practitioner guide
+
+Screenshots show made-up data.
 
 ## Register and get activated
 
@@ -32,6 +38,11 @@ In **My schedule and area**:
 
 Without slots, no patient can book you.
 
+<p class="shots">
+  <img :src="withBase('/images/app/practitioner-getting-started-en.png')" alt="Getting started" width="240" />
+  <img :src="withBase('/images/app/practitioner-schedule-en.png')" alt="My schedule and area" width="240" />
+</p>
+
 ## Answer requests
 
 **My appointments** lists the requests. **Accept** or **Decline** before the limit shown; without
@@ -39,6 +50,10 @@ an answer, the request goes to another practitioner. The patient's address appea
 accept. Before the care, read the attached prescription and the warning signs answers.
 
 You can suggest a new date or cancel, with a reason.
+
+<p class="shots">
+  <img :src="withBase('/images/app/practitioner-appointment-en.png')" alt="A request to accept or decline" width="240" />
+</p>
 
 ## On site
 

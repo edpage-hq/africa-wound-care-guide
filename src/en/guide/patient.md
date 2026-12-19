@@ -1,4 +1,10 @@
+<script setup>
+import { withBase } from 'vitepress';
+</script>
+
 # Patient guide
+
+Screenshots show made-up data.
 
 The Patient app is used to ask for care, pay for it and follow your record. Delays and amounts
 are set for each country: those that apply to your request are shown in the app.
@@ -22,11 +28,17 @@ In your profile:
 4. Give your position (**Use my position** or **Search an address**) and, at home, a **landmark**
    for the practitioner.
 5. If you have a prescription, photograph it.
-6. Choose a practitioner and a slot. The estimated price includes travel.
+6. Choose a practitioner and a time slot, from the list or on the map when it is shown. The estimated price includes travel.
 7. Read and accept the terms of the service, then **Send the request**.
 
 The first consultation is in person. A dressing or another service requires a previous
 consultation on the platform.
+
+<p class="shots">
+  <img :src="withBase('/images/app/patient-request-en.png')" alt="Choosing the service and place" width="240" />
+  <img :src="withBase('/images/app/patient-practitioners-en.png')" alt="Practitioners and time slots" width="240" />
+  <img :src="withBase('/images/app/patient-appointment-en.png')" alt="A confirmed appointment" width="240" />
+</p>
 
 ## Pay
 

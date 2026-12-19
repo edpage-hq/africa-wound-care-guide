@@ -1,4 +1,10 @@
+<script setup>
+import { withBase } from 'vitepress';
+</script>
+
 # Guide du praticien
+
+Les captures montrent des données fictives.
 
 ## S'inscrire et être activé
 
@@ -35,6 +41,11 @@ Dans **Mon agenda et ma zone** :
 
 Sans créneau, aucun patient ne peut vous réserver.
 
+<p class="shots">
+  <img :src="withBase('/images/app/practitioner-getting-started-fr.png')" alt="Prise en main" width="240" />
+  <img :src="withBase('/images/app/practitioner-schedule-fr.png')" alt="Mon agenda et ma zone" width="240" />
+</p>
+
 ## Répondre aux demandes
 
 **Mes rendez-vous** liste les demandes. **Accepter** ou **Refuser** avant la limite affichée ;
@@ -43,6 +54,10 @@ qu'après votre acceptation. Avant le soin, consultez l'ordonnance jointe et les
 signes d'alerte.
 
 Vous pouvez proposer une nouvelle date ou annuler, avec un motif.
+
+<p class="shots">
+  <img :src="withBase('/images/app/practitioner-appointment-fr.png')" alt="Une demande à accepter ou refuser" width="240" />
+</p>
 
 ## Sur place
 
