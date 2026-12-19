@@ -20,6 +20,9 @@ Elle n'est utilisable qu'avec un compte activé. Elle exige que le téléphone s
 code, et se verrouille d'elle-même. Si vous perdez le téléphone, prévenez l'administrateur : ses
 données sont effacées à son prochain contact avec le réseau.
 
+**Prise en main**, sur l'accueil, rappelle comment utiliser l'agenda, les rendez-vous, la présence, le
+dossier de soins et le mode hors ligne.
+
 ## Proposer ses disponibilités
 
 Dans **Mon agenda et ma zone** :
