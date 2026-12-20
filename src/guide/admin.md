@@ -42,7 +42,8 @@ Toute lecture d'un contenu médical est journalisée.
 
 - **Notations** : les notes laissées par les patients et les praticiens.
 - **Envois** : la livraison des messages par canal.
-- **Utilisateurs** : rechercher, suspendre et réactiver des comptes.
+- **Utilisateurs** : rechercher, suspendre et réactiver des comptes, ou envoyer un lien pour
+  choisir un mot de passe. La console ne change ni l'adresse ni le mot de passe d'un compte.
 
 ## Textes et site
 

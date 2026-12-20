@@ -44,7 +44,8 @@ Menu names below are given as the console shows them in English.
 
 - **Ratings**: what patients and practitioners left.
 - **Deliveries**: message delivery per channel.
-- **Users**: search, suspend and reactivate accounts.
+- **Users**: search, suspend and reactivate accounts, or send a link to choose a password. The
+  console changes neither the address nor the password of an account.
 
 ## Texts and website
 
