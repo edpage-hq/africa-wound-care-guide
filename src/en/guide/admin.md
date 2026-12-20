@@ -25,7 +25,8 @@ Menu names below are given as the console shows them in English.
 ## Requests and disputes
 
 - **Requests to handle**: offer another practitioner, or cancel and refund; settle reschedules
-  left without an answer.
+  left without an answer. When a practitioner is suspended or leaves, their visits to come are
+  listed here: give them to someone else one by one.
 - **Disputes**: read the recorded check-in, the other party's answer and the attached
   prescription, then apply the penalty, refund or reschedule. The decision needs a reason.
 

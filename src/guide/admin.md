@@ -24,7 +24,8 @@ Toute lecture d'un contenu médical est journalisée.
 ## Demandes et litiges
 
 - **Demandes à traiter** : proposez un autre praticien, ou annulez et remboursez ; tranchez les
-  reports restés sans réponse.
+  reports restés sans réponse. Quand un praticien est suspendu ou s'en va, ses visites à venir
+  apparaissent ici : confiez-les une par une à quelqu'un d'autre.
 - **Litiges** : consultez la présence enregistrée, la réponse de l'autre partie et l'ordonnance
   jointe, puis appliquez la pénalité, remboursez ou reportez. La décision demande un motif.
 
