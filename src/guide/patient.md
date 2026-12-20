@@ -55,6 +55,9 @@ qui s'affiche, ou donnez-lui les six chiffres placés dessous. Ne le faites qu'�
 et le code s'affichent aussi sans réseau, si vous avez ouvert l'application avec une connexion après
 la confirmation du rendez-vous.
 
+Si vous recevez un **message urgent** de votre praticien, ouvrez l'application aussitôt : la consigne à
+suivre s'affiche sur l'accueil, puis en haut du rendez-vous.
+
 ## Annuler ou reporter
 
 Le rendez-vous indique jusqu'à quand l'annulation et le report sont sans frais. Passé ce délai,

@@ -70,8 +70,9 @@ Vous pouvez proposer une nouvelle date ou annuler, avec un motif.
 3. **Signer** un document le fige : seule une nouvelle version le corrige.
 4. **Terminer le soin**.
 
-En cas de signe grave, **Signaler un cas urgent** envoie au patient la consigne de se rendre aux
-urgences. Un retard ou une absence se signale depuis le rendez-vous.
+En cas de signe grave, **Signaler un cas urgent** envoie au patient un message urgent ;
+la consigne de se rendre aux urgences s'affiche dans son application. Dites-la-lui aussi de vive
+voix. Un retard ou une absence se signale depuis le rendez-vous.
 
 ## Sans réseau
 

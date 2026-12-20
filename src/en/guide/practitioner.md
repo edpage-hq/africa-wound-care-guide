@@ -64,8 +64,9 @@ You can suggest a new date or cancel, with a reason.
 3. **Signing** a document freezes it: only a new version corrects it.
 4. **Finish the care**.
 
-On a serious sign, **Report an urgent case**: the patient gets the instruction to go to the emergency
-room. Report lateness or an absence from the appointment.
+On a serious sign, **Report an urgent case**: the patient gets an urgent message, and the
+instruction to go to the emergency room is shown in their app. Tell them in person
+too. Report lateness or an absence from the appointment.
 
 ## Without network
 

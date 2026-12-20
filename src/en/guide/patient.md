@@ -51,6 +51,9 @@ their state and the receipts. A balance due is paid before any new request.
 Open the appointment and give the **presence code** to the practitioner on arrival, and only
 then.
 
+If you get an **urgent message** from your practitioner, open the app at once: the instruction to
+follow is shown on the home screen, then at the top of the appointment.
+
 ## Cancel or reschedule
 
 The appointment shows until when cancelling and rescheduling are free. After that, a penalty is
