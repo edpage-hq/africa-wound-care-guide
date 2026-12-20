@@ -63,7 +63,8 @@ Vous pouvez proposer une nouvelle date ou annuler, avec un motif.
 ## Sur place
 
 1. **Enregistrer la présence** : visez le QR affiché sur le téléphone du patient, ou touchez
-   **Saisir le code à six chiffres**.
+   **Saisir le code à six chiffres**. Après plusieurs codes erronés, la saisie est bloquée un
+   moment ; le QR reste accepté. La localisation du téléphone doit être activée.
 2. Remplissez le **Dossier de soins** : nouvelle plaie ou observation, photos (avec le
    consentement du patient), rapport et ordonnances.
 3. **Signer** un document le fige : seule une nouvelle version le corrige.

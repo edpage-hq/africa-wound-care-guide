@@ -57,7 +57,8 @@ You can suggest a new date or cancel, with a reason.
 
 ## On site
 
-1. **Record the visit** with the patient's six-digit code.
+1. **Record the visit** with the patient's QR code or six-digit code. After several wrong codes,
+   typing is blocked for a while; the QR code still works. The phone's location must be on.
 2. Fill in the **care file**: new wound or observation, photos (with the patient's consent),
    report and prescriptions.
 3. **Signing** a document freezes it: only a new version corrects it.
