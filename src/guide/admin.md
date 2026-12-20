@@ -18,7 +18,8 @@ Toute lecture d'un contenu médical est journalisée.
 - **Test d'admission** : publiez la banque de questions de chaque niveau (modèle CSV fourni) et
   ses ressources de formation. Répondez aux questions contestées depuis le dossier.
 - **Praticiens** : changez un niveau, suspendez, levez une suspension, résiliez avec préavis, ou
-  **effacez les téléphones** d'un praticien qui a perdu le sien.
+  **effacez les téléphones** d'un praticien qui a perdu le sien. Le message indique combien de
+  téléphones seront effacés ; aucun signifie qu'il n'en reste pas à joindre.
 
 ## Demandes et litiges
 

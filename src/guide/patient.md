@@ -50,8 +50,10 @@ paiements** donne le suivi et les reçus. Un solde dû se règle avant toute nou
 
 ## Le jour du soin
 
-Ouvrez le rendez-vous et donnez le **code de présence** au praticien à son arrivée. Ne le donnez
-qu'à ce moment-là.
+Ouvrez le rendez-vous et touchez **Code de présence** à l'arrivée du praticien. Montrez-lui le QR
+qui s'affiche, ou donnez-lui les six chiffres placés dessous. Ne le faites qu'à ce moment-là. Le QR
+et le code s'affichent aussi sans réseau, si vous avez ouvert l'application avec une connexion après
+la confirmation du rendez-vous.
 
 ## Annuler ou reporter
 
