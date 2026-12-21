@@ -10,7 +10,7 @@ La console est réservée aux administrateurs d'un pays : chacun ne voit que le 
 demande un second facteur (code reçu par e-mail, application d'authentification ou clé d'accès).
 Toute lecture d'un contenu médical est journalisée.
 
-Dans le menu, un nombre à côté de **Vérification**, **Demandes à traiter** et **Litiges** indique
+Dans le menu, un nombre à côté de **Vérification**, **Alertes** et **Litiges** indique
 ce qui attend une décision.
 
 ## Praticiens
@@ -25,9 +25,11 @@ ce qui attend une décision.
   préavis, ou **effacer les téléphones** d'un praticien qui a perdu le sien. Le message indique combien de
   téléphones seront effacés ; aucun signifie qu'il n'en reste pas à joindre.
 
-## Demandes et litiges
+## Alertes et litiges
 
-- **Demandes à traiter** : filtrez par motif ou par praticien. Proposez un autre praticien, ou annulez et remboursez ; tranchez les
+- **Alertes** : chaque ligne dit pourquoi elle est là : praticien qui n'a pas répondu, a refusé,
+  a annulé ou a demandé trop de reports, nouvelle date refusée ou sans réponse. Filtrez par motif
+  ou par praticien. Proposez un autre praticien, ou annulez et remboursez ; tranchez les
   reports restés sans réponse. Quand un praticien est suspendu ou s'en va, ses visites à venir
   apparaissent ici : confiez-les une par une à quelqu'un d'autre.
 - **Litiges** : choisissez une ligne du tableau pour ouvrir sa fiche : présence enregistrée,
@@ -51,6 +53,10 @@ ce qui attend une décision.
 
 - **Notations** : les notes laissées par les patients et les praticiens.
 - **Envois** : la livraison des messages par canal.
+- **Journal d'accès** : qui a ouvert quel dossier, quand et depuis quel appareil, refus compris.
+  Filtrez par personne, élément, résultat ou dates. Le journal ne montre aucun contenu médical et
+  ne se modifie pas. Une ligne dont les comptes sont inconnus ou supprimés est visible dans tous
+  les pays.
 - **Utilisateurs** : rechercher, suspendre et réactiver des comptes, ou envoyer un lien pour
   choisir un mot de passe. La console ne change ni l'adresse ni le mot de passe d'un compte.
 

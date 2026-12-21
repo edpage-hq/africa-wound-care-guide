@@ -10,7 +10,7 @@ The console is reserved to the administrators of a country: each sees only their
 requires a second factor (a code by e-mail, an authenticator app or a passkey). Every read of
 medical content is logged.
 
-In the menu, a number next to the verification, requests and disputes entries shows how many
+In the menu, a number next to the verification, alerts and disputes entries shows how many
 await a decision.
 
 Menu names below are given as the console shows them in English.
@@ -25,9 +25,11 @@ Menu names below are given as the console shows them in English.
 - **Practitioners**: search by name, or filter by level and status. The menu at the end of a row
   lets you change a level, suspend, reinstate, terminate with notice, or erase the phones of a practitioner who lost theirs.
 
-## Requests and disputes
+## Alerts and disputes
 
-- **Requests to handle**: filter by reason or practitioner. Offer another practitioner, or cancel and refund; settle reschedules
+- **Alerts**: each row says why it is there: the practitioner did not answer, refused, cancelled or
+  asked for too many changes, or the new date was refused or left without an answer. Filter by
+  reason or practitioner. Offer another practitioner, or cancel and refund; settle reschedules
   left without an answer. When a practitioner is suspended or leaves, their visits to come are
   listed here: give them to someone else one by one.
 - **Disputes**: pick a row of the table to open its details: recorded check-in, messages sent to
@@ -50,6 +52,9 @@ Menu names below are given as the console shows them in English.
 
 - **Ratings**: what patients and practitioners left.
 - **Deliveries**: message delivery per channel.
+- **Access log**: who opened which record, when and from which device, refusals included. Filter by
+  person, item, outcome or dates. The log shows no medical content and cannot be changed. A row
+  whose accounts are unknown or deleted is visible in every country.
 - **Users**: search, suspend and reactivate accounts, or send a link to choose a password. The
   console changes neither the address nor the password of an account.
 
