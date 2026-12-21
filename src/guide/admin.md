@@ -10,6 +10,9 @@ La console est réservée aux administrateurs d'un pays : chacun ne voit que le 
 demande un second facteur (code reçu par e-mail, application d'authentification ou clé d'accès).
 Toute lecture d'un contenu médical est journalisée.
 
+Dans le menu, un nombre à côté de **Vérification**, **Demandes à traiter** et **Litiges** indique
+ce qui attend une décision.
+
 ## Praticiens
 
 - **Vérification** : ouvrez un dossier, contrôlez les pièces, confirmez le niveau, puis **Valider
@@ -17,17 +20,21 @@ Toute lecture d'un contenu médical est journalisée.
   **Valider le praticien**.
 - **Test d'admission** : publiez la banque de questions de chaque niveau (modèle CSV fourni) et
   ses ressources de formation. Répondez aux questions contestées depuis le dossier.
-- **Praticiens** : changez un niveau, suspendez, levez une suspension, résiliez avec préavis, ou
-  **effacez les téléphones** d'un praticien qui a perdu le sien. Le message indique combien de
+- **Praticiens** : cherchez un nom, ou filtrez par niveau et par situation. Le menu en bout de
+  ligne permet de changer un niveau, suspendre, lever une suspension, résilier avec
+  préavis, ou **effacer les téléphones** d'un praticien qui a perdu le sien. Le message indique combien de
   téléphones seront effacés ; aucun signifie qu'il n'en reste pas à joindre.
 
 ## Demandes et litiges
 
-- **Demandes à traiter** : proposez un autre praticien, ou annulez et remboursez ; tranchez les
+- **Demandes à traiter** : filtrez par motif ou par praticien. Proposez un autre praticien, ou annulez et remboursez ; tranchez les
   reports restés sans réponse. Quand un praticien est suspendu ou s'en va, ses visites à venir
   apparaissent ici : confiez-les une par une à quelqu'un d'autre.
-- **Litiges** : consultez la présence enregistrée, la réponse de l'autre partie et l'ordonnance
-  jointe, puis appliquez la pénalité, remboursez ou reportez. La décision demande un motif.
+- **Litiges** : choisissez une ligne du tableau pour ouvrir sa fiche : présence enregistrée,
+  messages envoyés aux deux parties, paiement, pénalité prévue par la grille, déclaration,
+  réponse de l'autre partie et ordonnance jointe. Appliquez ensuite la pénalité, remboursez ou
+  reportez. La décision demande un motif et ne se modifie plus. **Décidés** montre les litiges
+  déjà tranchés.
 
 ## Argent
 
