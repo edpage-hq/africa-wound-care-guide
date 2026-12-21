@@ -28,8 +28,10 @@ Menu names below are given as the console shows them in English.
 ## Alerts and disputes
 
 - **Alerts**: each row says why it is there: the practitioner did not answer, refused, cancelled or
-  asked for too many changes, or the new date was refused or left without an answer. Filter by
-  reason or practitioner. Offer another practitioner, or cancel and refund; settle reschedules
+  asked for too many changes, or the new date was refused or left without an answer. **Check-in
+  locked** flags too many wrong presence codes, while the lock lasts. **Practitioners to examine**
+  lists those whose absences reach the set threshold: once examined, choose **Mark as examined**;
+  suspend them if needed from **Practitioners**. Filter by reason or practitioner. Offer another practitioner, or cancel and refund; settle reschedules
   left without an answer. When a practitioner is suspended or leaves, their visits to come are
   listed here: give them to someone else one by one.
 - **Disputes**: pick a row of the table to open its details: recorded check-in, messages sent to

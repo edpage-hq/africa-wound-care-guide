@@ -28,8 +28,10 @@ ce qui attend une décision.
 ## Alertes et litiges
 
 - **Alertes** : chaque ligne dit pourquoi elle est là : praticien qui n'a pas répondu, a refusé,
-  a annulé ou a demandé trop de reports, nouvelle date refusée ou sans réponse. Filtrez par motif
-  ou par praticien. Proposez un autre praticien, ou annulez et remboursez ; tranchez les
+  a annulé ou a demandé trop de reports, nouvelle date refusée ou sans réponse. **Arrivée bloquée**
+  signale trop de codes de présence faux, tant que le blocage dure. **Praticiens à examiner** liste
+  ceux dont les absences atteignent le seuil réglé : après examen, choisissez **Marquer comme
+  examiné** ; suspendez si besoin depuis **Praticiens**. Filtrez par motif ou par praticien. Proposez un autre praticien, ou annulez et remboursez ; tranchez les
   reports restés sans réponse. Quand un praticien est suspendu ou s'en va, ses visites à venir
   apparaissent ici : confiez-les une par une à quelqu'un d'autre.
 - **Litiges** : choisissez une ligne du tableau pour ouvrir sa fiche : présence enregistrée,
