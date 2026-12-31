@@ -6,8 +6,8 @@ hero:
   text: User guides
   tagline: Wound care at home or at the practitioner's office.
   image:
-    light: /images/home.svg
-    dark: /images/home-reverse.svg
+    light: /images/logo.png
+    dark: /images/logo-reverse.png
     alt: Africa Wound Care
   actions:
     - theme: brand

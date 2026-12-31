@@ -6,8 +6,8 @@ hero:
   text: Guides d'utilisation
   tagline: Soins de plaies à domicile ou au cabinet.
   image:
-    light: /images/home.svg
-    dark: /images/home-reverse.svg
+    light: /images/logo.png
+    dark: /images/logo-reverse.png
     alt: Afrique Plaie
   actions:
     - theme: brand
