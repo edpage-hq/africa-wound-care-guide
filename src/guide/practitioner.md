@@ -30,6 +30,20 @@ de passe.
 **Prise en main**, sur l'accueil, rappelle comment utiliser l'agenda, les rendez-vous, la présence, le
 dossier de soins et le mode hors ligne.
 
+## Recevoir ses alertes sur WhatsApp
+
+Les demandes ont une limite de réponse : faites ce réglage dès votre première connexion.
+
+1. Dans votre profil, touchez **Vérifier mon numéro**. Saisissez votre numéro WhatsApp, puis
+   **Recevoir le code**.
+2. Saisissez le code reçu et touchez **Vérifier**.
+3. Revenez au profil, ouvrez **Notifications** et activez **Recevoir mes messages sur WhatsApp**.
+
+Sans ces étapes, vous n'êtes prévenu que par les notifications du téléphone ou par e-mail. L'écran
+**Notifications** indique aussi si votre téléphone les autorise, et permet de couper les messages
+facultatifs, comme les **Rappels de rendez-vous**. Les demandes, les annulations, les changements de
+date, les litiges et les codes ne peuvent pas être coupés.
+
 ## Proposer ses disponibilités
 
 Dans **Mon agenda et ma zone** :

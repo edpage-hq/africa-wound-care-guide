@@ -28,6 +28,19 @@ reaches the network.
 **Getting started**, on the home screen, recalls how to use the schedule, appointments, check-in,
 the care file and offline mode.
 
+## Receive your alerts on WhatsApp
+
+Requests must be answered before a limit: do this the first time you sign in.
+
+1. In your profile, tap **Verify my number**. Enter your WhatsApp number, then **Send me a code**.
+2. Enter the code you received and tap **Verify**.
+3. Back in the profile, open **Notifications** and turn on **Receive my messages on WhatsApp**.
+
+Without these steps, you are only told by phone notifications or by e-mail. The **Notifications**
+screen also says whether your phone allows them, and lets you turn off the optional messages, such as
+**Appointment reminders**. Requests, cancellations, changes of date, disputes and codes cannot be
+turned off.
+
 ## Offer your availability
 
 In **My schedule and area**:

@@ -19,7 +19,23 @@ arriver, il est envoyé par e-mail.
 Dans votre profil :
 
 - **Mes appareils** liste les téléphones connectés ; **Retirer** en déconnecte un.
-- **Recevoir mes messages sur WhatsApp** donne ou retire votre accord.
+- **Téléphone** : **Vérifier mon numéro** vous envoie un code sur WhatsApp.
+- **Notifications** règle les messages que vous recevez.
+
+## Choisir ses notifications
+
+Dans votre profil, touchez **Notifications** :
+
+- **Recevoir mes messages sur WhatsApp** donne votre accord, une fois votre numéro vérifié. Vous
+  pouvez le retirer à tout moment.
+- **Notifications du téléphone** indique si votre téléphone les autorise. Touchez la ligne pour le
+  changer.
+- **Email** sert quand un message n'a pas pu arriver autrement. Il ne peut pas être coupé.
+- **Messages que vous pouvez couper** liste ceux que votre pays rend facultatifs, comme les
+  **Rappels de rendez-vous**. Cette partie n'apparaît pas s'il n'y en a aucun.
+
+Les codes, les demandes, les annulations, les changements de date, les litiges et les messages urgents
+ne peuvent pas être coupés.
 
 ## Demander un soin
 
@@ -135,6 +151,9 @@ Touchez **Utiliser ce compte**. Son nom reste affiché en haut de l'écran : les
 paiements, les rendez-vous et le dossier sont alors les siens. **Mon compte** vous ramène au vôtre.
 Son adresse, son numéro et son mot de passe ne vous sont pas ouverts. Le praticien voit qui gère le
 compte.
+
+Vos choix de notifications ne valent que pour vous : ils ne changent pas ce que reçoivent le patient
+ou ses autres proches.
 
 ### Mettre fin à l'accès
 
