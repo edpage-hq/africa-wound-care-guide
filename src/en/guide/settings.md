@@ -14,17 +14,17 @@ The rules of a country are set in **Settings**, without a new version of the app
 
 ## The groups of settings
 
-| Group                           | What it changes                                                                                                        |
-| ------------------------------- | ---------------------------------------------------------------------------------------------------------------------- |
-| Services and booking            | Services offered, places of care, minimum notice, search radius: what a patient can ask for.                           |
-| Appointments and delays         | Time to accept and pay, cancellation threshold, reschedules, presence code, automatic closing, series of dressings.    |
-| Lateness, absences and disputes | Declaring lateness or an absence, penalties, time to dispute.                                                          |
-| Prices and money                | Prices, travel fees, commission, payment methods, payout frequency.                                                    |
-| Practitioners and admission     | Levels and care allowed, required documents, test, notice.                                                             |
-| Relatives' accounts             | Who can manage an account, documents asked for, age of majority, notifications, access kept or not after the handover. |
-| Medical content and texts       | Warning signs, templates, prescription codes, legal texts, contacts.                                                   |
-| Notifications                   | Active alerts, channel order, delay before fallback, message templates.                                                |
-| Security, data and exports      | Verification codes, data retention, exports.                                                                           |
+| Group                           | What it changes                                                                                                                      |
+| ------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------ |
+| Services and booking            | Services offered, places of care, minimum notice, search radius: what a patient can ask for.                                         |
+| Appointments and delays         | Time to accept and pay, cancellation threshold, reschedules, presence code, automatic closing, series of dressings.                  |
+| Lateness, absences and disputes | Declaring lateness or an absence, penalties and time to dispute them, contested care: deadline, share on hold, who bears the refund. |
+| Prices and money                | Prices, travel fees, commission, payment methods, payout frequency.                                                                  |
+| Practitioners and admission     | Levels and care allowed, required documents, test, notice.                                                                           |
+| Relatives' accounts             | Who can manage an account, documents asked for, age of majority, notifications, access kept or not after the handover.               |
+| Medical content and texts       | Warning signs, templates, prescription codes, legal texts, contacts.                                                                 |
+| Notifications                   | Active alerts, channel order, delay before fallback, message templates.                                                              |
+| Security, data and exports      | Verification codes, data retention, exports.                                                                                         |
 
 ## Before opening a country
 

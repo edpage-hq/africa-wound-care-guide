@@ -66,11 +66,17 @@ Cette page montre les séries de pansements proposées par les praticiens et l'�
   réponse de l'autre partie et ordonnance jointe. Appliquez ensuite la pénalité, remboursez ou
   reportez. La décision demande un motif et ne se modifie plus. **Décidés** montre les litiges
   déjà tranchés.
+- **Soin contesté** : le patient conteste un soin terminé, parfois déjà payé au praticien. La fiche
+  indique la part du praticien et qui supporte un remboursement. **Annuler et rembourser** rend tout au
+  patient ; **Le soin a eu lieu : clôturer** reconnaît le soin. Laissez au praticien le temps de
+  répondre : un soin ne se conteste qu'une fois.
 
 ## Argent
 
 - **Finances** : préparez les reversements, marquez-les comme versés, traitez les écarts avec
-  l'agrégateur de paiement.
+  l'agrégateur de paiement. **À récupérer auprès des praticiens** liste les soins remboursés après leur
+  versement : la somme se déduit seule des prochains reversements. Si le praticien vous la rend
+  directement, choisissez **Marquer comme rendu**.
 - **Exports comptables** : téléchargez le journal d'écritures ou les transactions, ou créez un
   jeton d'accès en lecture. Le jeton n'est affiché qu'une fois.
 
