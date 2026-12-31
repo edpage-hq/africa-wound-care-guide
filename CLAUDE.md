@@ -57,7 +57,7 @@ French is the root locale (no `/en/` prefix); English lives under `/en/`.
 pnpm docs:dev       # dev server
 pnpm docs:build     # production build — fails on broken links/missing assets
 pnpm docs:preview   # preview the production build
-pnpm docs:deploy    # build + publish .vitepress/build to gh-pages
+pnpm docs:deploy    # build + publish by hand; .github/workflows/deploy.yml does it on every push to master
 pnpm lint           # ESLint + Prettier + markdownlint (must pass before merge)
 pnpm lint:md        # markdownlint only
 pnpm format         # Prettier --write

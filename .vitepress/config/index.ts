@@ -23,9 +23,9 @@ export default defineVersionedConfig({
       'link',
       {
         rel: 'icon',
-        type: 'image/svg+xml',
-        sizes: 'any',
-        href: `${base}images/icon.svg`,
+        type: 'image/png',
+        sizes: '96x96',
+        href: `${base}images/icon.png`,
       },
     ],
     ['meta', { name: 'theme-color', content: '#0071BC' }],
@@ -39,8 +39,8 @@ export default defineVersionedConfig({
   themeConfig: {
     // https://vitepress.dev/reference/default-theme-config
     logo: {
-      light: '/images/icon.svg',
-      dark: '/images/icon-reverse.svg',
+      light: '/images/icon.png',
+      dark: '/images/icon-reverse.png',
       alt: 'Afrique Plaie',
       width: 48,
       height: 48,
