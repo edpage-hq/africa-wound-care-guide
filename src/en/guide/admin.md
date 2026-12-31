@@ -10,8 +10,8 @@ The console is reserved to the administrators of a country: each sees only their
 requires a second factor (a code by e-mail, an authenticator app or a passkey). Every read of
 medical content is logged.
 
-In the menu, a number next to the verification, alerts and disputes entries shows how many
-await a decision.
+In the menu, a number next to the verification, relatives' accounts, alerts and disputes entries
+shows how many await a decision.
 
 Menu names below are given as the console shows them in English.
 
@@ -23,7 +23,32 @@ Menu names below are given as the console shows them in English.
 - **Admission test**: publish the question bank of each level (CSV template provided) and its
   training resources. Answer disputed questions from the candidate's file.
 - **Practitioners**: search by name, or filter by level and status. The menu at the end of a row
-  lets you change a level, suspend, reinstate, terminate with notice, or erase the phones of a practitioner who lost theirs.
+  lets you change a level, suspend, reinstate, terminate with notice, or erase the phones of a
+  practitioner who lost theirs.
+
+## Relatives' accounts
+
+This page lists the parents, guardians and authorised people who manage a patient's account. Filter
+by status or name.
+
+- **Accept** or **Refuse**: open the documents first. An identity document alone does not prove the
+  family link: check it before you accept. The relative will be able to request care, pay and read
+  the medical record. If you refuse, they read your reason and their documents are deleted.
+- **End** takes the access away at once, with a reason. If nobody else manages the account and the
+  patient has no number of their own, nobody can open it any more.
+- **Now an adult** flags a child whose account a parent still manages. Nothing stops by itself.
+- **Hand over to the patient** gives them their account, even after the link has ended. Check who
+  they are first, since the number you enter will open the account. They receive a code by WhatsApp
+  and give it to you; enter it, then **Hand the account over**. Depending on the settings, their
+  relatives keep or lose their access.
+
+A person authorised by the patient does not wait for you: the code the patient gives is enough.
+
+## Care series
+
+This page shows the series of dressings proposed by practitioners and the state of each session.
+**Stop and refund** ends the series and refunds the sessions that did not take place; **Refund the
+session** stops only one. Both ask for a reason.
 
 ## Alerts and disputes
 
@@ -31,9 +56,12 @@ Menu names below are given as the console shows them in English.
   asked for too many changes, or the new date was refused or left without an answer. **Check-in
   locked** flags too many wrong presence codes, while the lock lasts. **Practitioners to examine**
   lists those whose absences reach the set threshold: once examined, choose **Mark as examined**;
-  suspend them if needed from **Practitioners**. Filter by reason or practitioner. Offer another practitioner, or cancel and refund; settle reschedules
-  left without an answer. When a practitioner is suspended or leaves, their visits to come are
-  listed here: give them to someone else one by one.
+  suspend them if needed from **Practitioners**. **Paid, no follow-up** flags a paid appointment
+  whose date has passed with no arrival nor absence recorded: **Decide who gets the money** refunds
+  the patient or pays the practitioner their share. Filter by reason or practitioner. Offer another
+  practitioner, or cancel and refund; settle reschedules left without an answer. When a practitioner
+  is suspended or leaves, their visits to come are listed here: give them to someone else one by
+  one.
 - **Disputes**: pick a row of the table to open its details: recorded check-in, messages sent to
   both parties, payment, penalty set by the grid, statement, the other party's answer and the
   attached prescription. Then apply the penalty, refund or reschedule. The decision needs a
@@ -54,9 +82,10 @@ Menu names below are given as the console shows them in English.
 
 - **Ratings**: what patients and practitioners left.
 - **Deliveries**: message delivery per channel.
-- **Access log**: who opened which record, when and from which device, refusals included. Filter by
-  person, item, outcome or dates. The log shows no medical content and cannot be changed. A row
-  whose accounts are unknown or deleted is visible in every country.
+- **Access log**: who opened which record, when and from which device, refusals included. When a
+  relative acts for a patient, the relative's name is kept. Filter by person, item, outcome or
+  dates. The log shows no medical content and cannot be changed. A row whose accounts are unknown or
+  deleted is visible in every country.
 - **Users**: search, suspend and reactivate accounts, or send a link to choose a password. The
   console changes neither the address nor the password of an account.
 

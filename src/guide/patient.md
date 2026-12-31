@@ -28,7 +28,8 @@ Dans votre profil :
    l'application vous oriente vers les urgences : suivez cette consigne.
 3. Choisissez le **service** et le **lieu du soin** (à domicile ou au cabinet).
 4. Indiquez votre position (**Utiliser ma position** ou **Chercher une adresse**) et, à domicile,
-   un **repère** pour le praticien.
+   un **repère** pour le praticien. Validez l'adresse au clavier et attendez **Position
+   enregistrée** : une adresse modifiée ensuite doit être validée de nouveau.
 5. Si vous avez une ordonnance, photographiez-la.
 6. Choisissez un praticien et un créneau, dans la liste ou sur la carte lorsqu'elle est affichée. Le prix estimé comprend le déplacement.
 7. Lisez et acceptez les conditions d'utilisation du service, puis **Envoyer la demande**.
@@ -58,6 +59,29 @@ la confirmation du rendez-vous.
 Si vous recevez un **message urgent** de votre praticien, ouvrez l'application aussitôt : la consigne à
 suivre s'affiche sur l'accueil, puis en haut du rendez-vous.
 
+## Confirmer le soin
+
+Quand le praticien a terminé, le rendez-vous passe à l'état réalisé. Touchez **Confirmer le soin**
+pour dire qu'il a bien eu lieu : le rendez-vous est clôturé. Sans réponse de votre part, il se
+clôture seul à la date affichée. Si le soin n'a pas eu lieu, ne confirmez pas et contactez le
+support avant cette date.
+
+## Suivre une série de pansements
+
+Pendant ou après une visite, votre praticien peut vous proposer plusieurs pansements d'avance.
+Retrouvez la proposition dans **Mes séries de soins**.
+
+1. Lisez les dates, le prix par séance et le total de la série.
+2. Acceptez les conditions si elles s'affichent, puis touchez **Approuver la série** avant la date
+   limite. **Refuser la série** ne crée aucun rendez-vous.
+3. Touchez **Payer la série** avant la date limite : la série se paie en une fois. Sans paiement à
+   temps, elle est annulée en entier.
+
+Chaque séance devient ensuite un rendez-vous ordinaire, avec son code de présence. La série indique
+ce qui se passe si vous ne pouvez pas venir à une séance : selon votre pays, elle est reportée sans
+remboursement, ou remboursée si vous l'annulez à temps. Pour arrêter toute la série, contactez le
+support.
+
 ## Annuler ou reporter
 
 Le rendez-vous indique jusqu'à quand l'annulation et le report sont sans frais. Passé ce délai,
@@ -75,3 +99,45 @@ information médicale.
 **Mon dossier** réunit vos dossiers de plaie, rapports et ordonnances. Seuls vous et les praticiens
 qui vous suivent y accèdent. Pour l'ouvrir à un nouveau praticien, touchez **Partager mon dossier
 avec ce praticien** sur le rendez-vous ; **Retirer** met fin au partage.
+
+## Gérer le compte d'un proche
+
+Un parent, un tuteur ou une personne de confiance peut gérer le compte d'un patient depuis son propre
+compte, si votre pays le permet.
+
+### Ajouter un proche
+
+Dans **Mes proches**, touchez **Ajouter un proche** et dites qui vous êtes :
+
+- **Son père ou sa mère**, pour un enfant mineur, ou **Son tuteur**, pour un mineur ou une personne
+  dépendante : donnez son nom, sa date de naissance et la photo des pièces demandées. Africa Wound
+  Care vérifie en général la demande avant de vous donner accès ; vous êtes prévenu de la réponse.
+- **Une personne de confiance** : saisissez le numéro du patient. Il reçoit un code et vous le donne
+  s'il est d'accord.
+
+Seul Africa Wound Care voit ces pièces.
+
+### Agir pour lui
+
+Touchez **Utiliser ce compte**. Son nom reste affiché en haut de l'écran : les demandes, les
+paiements, les rendez-vous et le dossier sont alors les siens. **Mon compte** vous ramène au vôtre.
+Son adresse, son numéro et son mot de passe ne vous sont pas ouverts. Le praticien voit qui gère le
+compte.
+
+### Mettre fin à l'accès
+
+- **Retirer**, à côté d'un compte que vous gérez, met fin à votre accès. Si personne d'autre ne peut
+  ouvrir ce compte, il est supprimé : l'application vous prévient avant.
+- Si un proche gère le vôtre, il apparaît sous **Qui gère mon compte**. **Retirer** lui enlève l'accès
+  aussitôt, sans motif à donner.
+
+### Remettre le compte à un enfant devenu majeur
+
+À sa majorité, **Mes proches** vous invite à lui remettre son compte. Faites-le avec lui :
+
+1. Touchez **Remettre le compte**. L'écran dit si vous garderez un accès ensuite.
+2. Saisissez **son** numéro WhatsApp, pas le vôtre, puis **Envoyer le code au patient**.
+3. Saisissez le code qu'il a reçu et touchez **Remettre le compte**.
+
+Il se connecte désormais avec ce numéro et garde son dossier, ses rendez-vous et ses paiements. Vous
+ne pouvez pas annuler cette remise.
