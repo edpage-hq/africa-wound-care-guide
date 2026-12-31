@@ -78,6 +78,17 @@ En cas de signe grave, **Signaler un cas urgent** envoie au patient un message u
 la consigne de se rendre aux urgences s'affiche dans son application. Dites-la-lui aussi de vive
 voix. Un retard ou une absence se signale depuis le rendez-vous.
 
+## Répondre à un soin contesté
+
+Un patient peut contester un soin terminé, même après votre reversement. Le rendez-vous passe alors en
+litige :
+
+1. Ouvrez-le, touchez **Répondre à la contestation** et donnez votre version. Vous ne pouvez répondre
+   qu'une fois.
+2. Le dossier de soins reste ouvert : complétez-le si besoin.
+3. Africa Wound Care tranche. Si le soin est reconnu, votre part vous revient. Si le patient est
+   remboursé, elle est reprise, sauf si votre pays a choisi de vous la laisser.
+
 ## Proposer une série de pansements
 
 Depuis une visite en cours ou terminée, touchez **Proposer une série** :
@@ -111,3 +122,8 @@ reste affiché. Accepter une demande ou consulter vos paiements exige une connex
 
 **Mes reversements** affiche le montant à reverser, les versements et le détail de chaque part,
 commission déduite.
+
+- **Soins contestés, en attente de décision** : votre part sur ces soins, bloquée jusqu'à la décision.
+- **À déduire de vos prochains reversements** : la part d'un soin remboursé au patient alors qu'elle
+  vous était déjà versée. Tant qu'il reste une somme à rendre, vous ne pouvez pas supprimer votre
+  compte.

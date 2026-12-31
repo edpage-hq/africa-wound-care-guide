@@ -59,8 +59,20 @@ follow is shown on the home screen, then at the top of the appointment.
 
 Once the practitioner has finished, the appointment is marked as done. Tap **Confirm the care** to say
 that it took place: the appointment is closed. Without an answer from you, it closes by itself on
-the date shown. If the care did not take place, do not confirm, and contact the support before that
-date.
+the date shown. If you disagree, do not confirm: contest the care.
+
+## Contest a care
+
+If the care did not take place or went wrong, you can contest it, even once the appointment is closed.
+The deadline is shown on the appointment.
+
+1. Open the appointment and tap **Contest the care**.
+2. Explain what happened, then confirm. The practitioner can answer once.
+3. Africa Wound Care decides: either you are refunded, or the care stands and the appointment is
+   closed. Nothing is refunded before this decision, which is final.
+
+Depending on your country, a care you have confirmed can no longer be contested. If the button is not
+shown, contact the support.
 
 ## Follow a series of dressings
 
@@ -85,8 +97,8 @@ remain.
 
 ## Report a problem
 
-From the appointment you can report an absence, dispute a penalty, and rate the practitioner
-after the care. **Contact support** opens WhatsApp: send no medical information there.
+From the appointment you can report an absence, dispute a penalty, contest a care, and rate
+the practitioner after the care. **Contact support** opens WhatsApp: send no medical information there.
 
 ## My records
 

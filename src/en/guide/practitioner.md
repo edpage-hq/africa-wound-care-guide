@@ -72,6 +72,15 @@ On a serious sign, **Report an urgent case**: the patient gets an urgent message
 instruction to go to the emergency room is shown in their app. Tell them in person
 too. Report lateness or an absence from the appointment.
 
+## Answer a contested care
+
+A patient can contest a finished care, even after your payout. The appointment then becomes a dispute:
+
+1. Open it, tap **Answer the patient** and give your side. You can answer only once.
+2. The care file stays open: complete it if needed.
+3. Africa Wound Care decides. If the care stands, your share is yours again. If the patient is
+   refunded, it is taken back, unless your country has chosen to leave it to you.
+
 ## Propose a series of dressings
 
 From a visit in progress or finished, tap **Propose a series**:
@@ -100,3 +109,7 @@ Accepting a request or reading your payments needs a connection.
 ## Earnings
 
 **My earnings** shows what you are owed, the payouts and each share, commission deducted.
+
+- **Contested care, awaiting a decision**: your share of these visits, on hold until the decision.
+- **To deduct from your next payouts**: the share of a care refunded to the patient after it had been
+  paid to you. While an amount is left to give back, you cannot delete your account.

@@ -66,11 +66,17 @@ session** stops only one. Both ask for a reason.
   both parties, payment, penalty set by the grid, statement, the other party's answer and the
   attached prescription. Then apply the penalty, refund or reschedule. The decision needs a
   reason and is final. The second tab lists the disputes already decided.
+- **Contested care**: the patient contests a finished care, sometimes already paid to the practitioner.
+  The details show the practitioner's share and who bears a refund. **Cancel and refund** gives
+  everything back to the patient; **The care took place: close** upholds the care. Give the
+  practitioner time to answer: a care can be contested only once.
 
 ## Money
 
 - **Finance**: prepare payouts, mark them as paid, handle differences with the payment
-  aggregator.
+  aggregator. **To recover from practitioners** lists care refunded after it was paid out: the amount is
+  deducted from the next payouts by itself. If the practitioner gives it back directly, choose **Mark as
+  given back**.
 - **Accounting exports**: download the journal or the transactions, or create a read token. The
   token is shown once.
 

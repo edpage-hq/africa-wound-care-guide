@@ -63,8 +63,20 @@ suivre s'affiche sur l'accueil, puis en haut du rendez-vous.
 
 Quand le praticien a terminé, le rendez-vous passe à l'état réalisé. Touchez **Confirmer le soin**
 pour dire qu'il a bien eu lieu : le rendez-vous est clôturé. Sans réponse de votre part, il se
-clôture seul à la date affichée. Si le soin n'a pas eu lieu, ne confirmez pas et contactez le
-support avant cette date.
+clôture seul à la date affichée. Si vous n'êtes pas d'accord, ne confirmez pas : contestez le soin.
+
+## Contester un soin
+
+Si le soin n'a pas eu lieu ou s'est mal passé, vous pouvez le contester, même une fois le rendez-vous
+clôturé. La date limite est affichée dans le rendez-vous.
+
+1. Ouvrez le rendez-vous et touchez **Contester le soin**.
+2. Expliquez ce qui s'est passé, puis confirmez. Le praticien peut répondre une fois.
+3. Africa Wound Care tranche : soit vous êtes remboursé, soit le soin est reconnu et le rendez-vous
+   clôturé. Rien n'est remboursé avant cette décision, qui est définitive.
+
+Selon votre pays, un soin que vous avez confirmé ne peut plus être contesté. Si le bouton ne
+s'affiche pas, contactez le support.
 
 ## Suivre une série de pansements
 
@@ -90,8 +102,8 @@ l'application affiche ceux qui restent.
 
 ## Signaler un problème
 
-Depuis le rendez-vous, vous pouvez signaler une absence, contester une pénalité, puis noter le
-praticien après le soin. **Contacter le support** ouvre WhatsApp : n'y transmettez aucune
+Depuis le rendez-vous, vous pouvez signaler une absence, contester une pénalité ou un soin, puis
+noter le praticien après le soin. **Contacter le support** ouvre WhatsApp : n'y transmettez aucune
 information médicale.
 
 ## Mon dossier

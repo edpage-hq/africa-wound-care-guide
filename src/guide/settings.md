@@ -14,17 +14,17 @@ Les règles d'un pays se règlent dans **Réglages**, sans nouvelle version des 
 
 ## Les groupes de réglages
 
-| Groupe                       | Ce qu'il change                                                                                                                |
-| ---------------------------- | ------------------------------------------------------------------------------------------------------------------------------ |
-| Services et réservation      | Services proposés, lieux de soin, délai minimal de réservation, rayon de recherche : ce que le patient peut demander.          |
-| Rendez-vous et délais        | Temps laissé pour accepter et payer, seuil d'annulation, reports, code de présence, clôture automatique, séries de pansements. |
-| Retards, absences et litiges | Déclaration d'un retard ou d'une absence, pénalités, délai de contestation.                                                    |
-| Tarifs et argent             | Prix, frais de déplacement, commission, moyens de paiement, fréquence des reversements.                                        |
-| Praticiens et admission      | Niveaux et soins permis, pièces exigées, test, préavis.                                                                        |
-| Comptes de proches           | Qui peut gérer un compte, pièces demandées, âge de la majorité, notifications, accès gardé ou non après la remise.             |
-| Contenus médicaux et textes  | Signes d'alerte, canevas, codes d'ordonnance, textes juridiques, contacts.                                                     |
-| Notifications                | Alertes actives, ordre des canaux, attente avant repli, modèles de messages.                                                   |
-| Sécurité, données et exports | Codes de vérification, conservation des données, exports.                                                                      |
+| Groupe                       | Ce qu'il change                                                                                                                                      |
+| ---------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Services et réservation      | Services proposés, lieux de soin, délai minimal de réservation, rayon de recherche : ce que le patient peut demander.                                |
+| Rendez-vous et délais        | Temps laissé pour accepter et payer, seuil d'annulation, reports, code de présence, clôture automatique, séries de pansements.                       |
+| Retards, absences et litiges | Déclaration d'un retard ou d'une absence, pénalités et délai pour les contester, soin contesté : délai, part bloquée, qui supporte le remboursement. |
+| Tarifs et argent             | Prix, frais de déplacement, commission, moyens de paiement, fréquence des reversements.                                                              |
+| Praticiens et admission      | Niveaux et soins permis, pièces exigées, test, préavis.                                                                                              |
+| Comptes de proches           | Qui peut gérer un compte, pièces demandées, âge de la majorité, notifications, accès gardé ou non après la remise.                                   |
+| Contenus médicaux et textes  | Signes d'alerte, canevas, codes d'ordonnance, textes juridiques, contacts.                                                                           |
+| Notifications                | Alertes actives, ordre des canaux, attente avant repli, modèles de messages.                                                                         |
+| Sécurité, données et exports | Codes de vérification, conservation des données, exports.                                                                                            |
 
 ## Avant d'ouvrir un pays
 
