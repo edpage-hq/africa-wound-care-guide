@@ -28,7 +28,7 @@ export default defineVersionedConfig({
         href: `${base}images/icon.png`,
       },
     ],
-    ['meta', { name: 'theme-color', content: '#0071BC' }],
+    ['meta', { name: 'theme-color', content: '#E20613' }],
     ['meta', { property: 'og:type', content: 'website' }],
     ['meta', { property: 'og:locale', content: 'fr' }],
     ['meta', { property: 'og:title', content: 'Afrique Plaie | Guides' }],
