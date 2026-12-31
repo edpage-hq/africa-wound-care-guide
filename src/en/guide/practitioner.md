@@ -51,6 +51,9 @@ accept. Before the care, read the attached prescription and the warning signs an
 
 You can suggest a new date or cancel, with a reason.
 
+**Account managed by** means that a parent, a guardian or a trusted person acts for the patient in
+the app.
+
 <p class="shots">
   <img :src="withBase('/images/app/practitioner-appointment-en.png')" alt="A request to accept or decline" width="240" />
 </p>
@@ -62,11 +65,26 @@ You can suggest a new date or cancel, with a reason.
 2. Fill in the **care file**: new wound or observation, photos (with the patient's consent),
    report and prescriptions.
 3. **Signing** a document freezes it: only a new version corrects it.
-4. **Finish the care**.
+4. **Finish the care**. The patient then confirms that it took place; without an answer, the
+   appointment closes by itself on the date shown.
 
 On a serious sign, **Report an urgent case**: the patient gets an urgent message, and the
 instruction to go to the emergency room is shown in their app. Tell them in person
 too. Report lateness or an absence from the appointment.
+
+## Propose a series of dressings
+
+From a visit in progress or finished, tap **Propose a series**:
+
+1. Choose the date of the first session, the days between two sessions and how many there are. You
+   must be free on each date.
+2. **Send to the patient**. They see the dates and the total price, then approve the series and pay
+   for it in a single payment.
+
+**My care series** shows where each proposal stands. Until the patient answers, **Withdraw the
+proposal** cancels it; do this before proposing another one from the same visit. Once the series is
+approved, each session is an appointment already accepted: record the visit and fill in the care file
+every time. Your share is counted session by session.
 
 ## Without network
 

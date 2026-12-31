@@ -10,8 +10,8 @@ La console est réservée aux administrateurs d'un pays : chacun ne voit que le 
 demande un second facteur (code reçu par e-mail, application d'authentification ou clé d'accès).
 Toute lecture d'un contenu médical est journalisée.
 
-Dans le menu, un nombre à côté de **Vérification**, **Alertes** et **Litiges** indique
-ce qui attend une décision.
+Dans le menu, un nombre à côté de **Vérification**, **Comptes de proches**, **Alertes** et
+**Litiges** indique ce qui attend une décision.
 
 ## Praticiens
 
@@ -20,20 +20,47 @@ ce qui attend une décision.
   **Valider le praticien**.
 - **Test d'admission** : publiez la banque de questions de chaque niveau (modèle CSV fourni) et
   ses ressources de formation. Répondez aux questions contestées depuis le dossier.
-- **Praticiens** : cherchez un nom, ou filtrez par niveau et par situation. Le menu en bout de
-  ligne permet de changer un niveau, suspendre, lever une suspension, résilier avec
-  préavis, ou **effacer les téléphones** d'un praticien qui a perdu le sien. Le message indique combien de
-  téléphones seront effacés ; aucun signifie qu'il n'en reste pas à joindre.
+- **Praticiens** : cherchez un nom, ou filtrez par niveau et par situation. Le menu en bout de ligne
+  permet de changer un niveau, suspendre, lever une suspension, résilier avec préavis, ou **effacer
+  les téléphones** d'un praticien qui a perdu le sien. Le message indique combien de téléphones
+  seront effacés ; aucun signifie qu'il n'en reste pas à joindre.
+
+## Comptes de proches
+
+Cette page liste les parents, tuteurs et personnes autorisées qui gèrent le compte d'un patient.
+Filtrez par état ou par nom.
+
+- **Accepter** ou **Refuser** : ouvrez d'abord les pièces. Une pièce d'identité ne prouve pas à elle
+  seule le lien de parenté : vérifiez-le avant d'accepter. Le proche pourra demander des soins, payer
+  et lire le dossier médical. En cas de refus, il lit votre motif et ses pièces sont supprimées.
+- **Mettre fin** retire l'accès aussitôt, avec un motif. Si personne d'autre ne gère le compte et que
+  le patient n'a pas de numéro à lui, plus personne ne peut l'ouvrir.
+- **Devenu majeur** signale un enfant dont un parent gère encore le compte. Rien ne s'arrête seul.
+- **Remettre au patient** lui donne son compte, même après la fin du lien. Vérifiez d'abord son
+  identité, car le numéro saisi ouvrira le compte. Il reçoit un code par WhatsApp et vous le donne ;
+  saisissez-le, puis **Remettre le compte**. Selon les réglages, ses proches gardent ou perdent leur
+  accès.
+
+Une personne autorisée par le patient n'attend pas votre accord : le code donné par le patient suffit.
+
+## Séries de soins
+
+Cette page montre les séries de pansements proposées par les praticiens et l'état de chaque séance.
+**Arrêter et rembourser** met fin à la série et rembourse les séances qui n'ont pas eu lieu ;
+**Rembourser la séance** n'en arrête qu'une. Les deux demandent un motif.
 
 ## Alertes et litiges
 
-- **Alertes** : chaque ligne dit pourquoi elle est là : praticien qui n'a pas répondu, a refusé,
-  a annulé ou a demandé trop de reports, nouvelle date refusée ou sans réponse. **Arrivée bloquée**
+- **Alertes** : chaque ligne dit pourquoi elle est là : praticien qui n'a pas répondu, a refusé, a
+  annulé ou a demandé trop de reports, nouvelle date refusée ou sans réponse. **Arrivée bloquée**
   signale trop de codes de présence faux, tant que le blocage dure. **Praticiens à examiner** liste
   ceux dont les absences atteignent le seuil réglé : après examen, choisissez **Marquer comme
-  examiné** ; suspendez si besoin depuis **Praticiens**. Filtrez par motif ou par praticien. Proposez un autre praticien, ou annulez et remboursez ; tranchez les
-  reports restés sans réponse. Quand un praticien est suspendu ou s'en va, ses visites à venir
-  apparaissent ici : confiez-les une par une à quelqu'un d'autre.
+  examiné** ; suspendez si besoin depuis **Praticiens**. **Payé, sans suite** signale un rendez-vous
+  payé dont la date est passée sans arrivée enregistrée ni absence signalée : **Décider qui reçoit
+  l'argent** rembourse le patient ou paie sa part au praticien. Filtrez par motif ou par praticien.
+  Proposez un autre praticien, ou annulez et remboursez ; tranchez les reports restés sans réponse.
+  Quand un praticien est suspendu ou s'en va, ses visites à venir apparaissent ici : confiez-les une
+  par une à quelqu'un d'autre.
 - **Litiges** : choisissez une ligne du tableau pour ouvrir sa fiche : présence enregistrée,
   messages envoyés aux deux parties, paiement, pénalité prévue par la grille, déclaration,
   réponse de l'autre partie et ordonnance jointe. Appliquez ensuite la pénalité, remboursez ou
@@ -56,7 +83,8 @@ ce qui attend une décision.
 - **Notations** : les notes laissées par les patients et les praticiens.
 - **Envois** : la livraison des messages par canal.
 - **Journal d'accès** : qui a ouvert quel dossier, quand et depuis quel appareil, refus compris.
-  Filtrez par personne, élément, résultat ou dates. Le journal ne montre aucun contenu médical et
+  Quand un proche agit pour un patient, c'est son nom qui est gardé. Filtrez par personne, élément,
+  résultat ou dates. Le journal ne montre aucun contenu médical et
   ne se modifie pas. Une ligne dont les comptes sont inconnus ou supprimés est visible dans tous
   les pays.
 - **Utilisateurs** : rechercher, suspendre et réactiver des comptes, ou envoyer un lien pour

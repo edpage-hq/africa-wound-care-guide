@@ -26,7 +26,8 @@ In your profile:
    you to the emergency room: follow that instruction.
 3. Choose the **service** and the **place of care** (at home or at the office).
 4. Give your position (**Use my position** or **Search an address**) and, at home, a **landmark**
-   for the practitioner.
+   for the practitioner. Submit the address from the keyboard and wait for **Position saved**: an
+   address changed afterwards must be submitted again.
 5. If you have a prescription, photograph it.
 6. Choose a practitioner and a time slot, from the list or on the map when it is shown. The estimated price includes travel.
 7. Read and accept the terms of the service, then **Send the request**.
@@ -54,6 +55,28 @@ then.
 If you get an **urgent message** from your practitioner, open the app at once: the instruction to
 follow is shown on the home screen, then at the top of the appointment.
 
+## Confirm the care
+
+Once the practitioner has finished, the appointment is marked as done. Tap **Confirm the care** to say
+that it took place: the appointment is closed. Without an answer from you, it closes by itself on
+the date shown. If the care did not take place, do not confirm, and contact the support before that
+date.
+
+## Follow a series of dressings
+
+During or after a visit, your practitioner can propose several dressings in advance. Find the
+proposal in **My care series**.
+
+1. Read the dates, the price per session and the total for the series.
+2. Accept the terms if they are shown, then tap **Approve the series** before the deadline.
+   **Decline the series** creates no appointment.
+3. Tap **Pay the series** before the deadline: the whole series is paid in a single payment.
+   Without payment in time, all of it is cancelled.
+
+Each session then becomes an ordinary appointment, with its presence code. The series says what
+happens if you cannot attend a session: depending on your country, it is moved to another date
+without a refund, or refunded if you cancel in time. To stop the whole series, contact the support.
+
 ## Cancel or reschedule
 
 The appointment shows until when cancelling and rescheduling are free. After that, a penalty is
@@ -70,3 +93,44 @@ after the care. **Contact support** opens WhatsApp: send no medical information 
 **My records** holds your wound records, reports and prescriptions. Only you and the practitioners
 who follow you can read it. To open it to a new practitioner, tap **Share my records with this
 practitioner** on the appointment; **Stop sharing** ends it.
+
+## Manage a relative's account
+
+A parent, a guardian or a trusted person can manage a patient's account from their own account, if
+your country allows it.
+
+### Add a relative
+
+In **My relatives**, tap **Add a relative** and say who you are:
+
+- **Their father or mother**, for a child under age, or **Their guardian**, for a minor or a
+  dependent person: give their name, their date of birth and a photo of the documents asked for.
+  Africa Wound Care usually checks the request before giving you access; you are told the answer.
+- **Someone they trust**: enter the patient's number. They receive a code and give it to you if they
+  agree.
+
+Only Africa Wound Care sees these documents.
+
+### Act for them
+
+Tap **Use this account**. Their name stays at the top of the screen: requests, payments,
+appointments and records are then theirs. **My account** takes you back to yours. Their address,
+number and password are not open to you. The practitioner sees who manages the account.
+
+### End the access
+
+- **Remove**, next to an account you manage, ends your access. If nobody else can open that account,
+  it is deleted: the app warns you first.
+- If a relative manages yours, they are listed under **Who manages my account**. **Remove** takes
+  their access away at once, with no reason to give.
+
+### Hand the account over to a child who came of age
+
+When they come of age, **My relatives** invites you to hand their account over. Do it with them:
+
+1. Tap **Hand the account over**. The screen says whether you keep an access afterwards.
+2. Enter **their** WhatsApp number, not yours, then **Send the code to the patient**.
+3. Enter the code they received and tap **Hand the account over**.
+
+They now sign in with that number and keep their record, appointments and payments. You cannot undo
+this.

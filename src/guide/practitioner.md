@@ -56,6 +56,9 @@ signes d'alerte.
 
 Vous pouvez proposer une nouvelle date ou annuler, avec un motif.
 
+**Compte géré par** indique qu'un parent, un tuteur ou une personne de confiance agit pour le patient
+dans l'application.
+
 <p class="shots">
   <img :src="withBase('/images/app/practitioner-appointment-fr.png')" alt="Une demande à accepter ou refuser" width="240" />
 </p>
@@ -68,11 +71,26 @@ Vous pouvez proposer une nouvelle date ou annuler, avec un motif.
 2. Remplissez le **Dossier de soins** : nouvelle plaie ou observation, photos (avec le
    consentement du patient), rapport et ordonnances.
 3. **Signer** un document le fige : seule une nouvelle version le corrige.
-4. **Terminer le soin**.
+4. **Terminer le soin**. Le patient confirme ensuite que le soin a eu lieu ; sans réponse, le
+   rendez-vous se clôture seul à la date affichée.
 
 En cas de signe grave, **Signaler un cas urgent** envoie au patient un message urgent ;
 la consigne de se rendre aux urgences s'affiche dans son application. Dites-la-lui aussi de vive
 voix. Un retard ou une absence se signale depuis le rendez-vous.
+
+## Proposer une série de pansements
+
+Depuis une visite en cours ou terminée, touchez **Proposer une série** :
+
+1. Choisissez la date de la première séance, les jours entre deux séances et leur nombre. Vous devez
+   être libre à chaque date.
+2. **Envoyer au patient**. Il voit les dates et le prix total, puis approuve et paie la série en une
+   fois.
+
+**Mes séries de soins** montre où en est chaque proposition. Tant que le patient n'a pas répondu,
+**Retirer la proposition** l'annule ; il faut le faire avant d'en proposer une autre depuis la même
+visite. Une fois la série approuvée, chaque séance est un rendez-vous déjà accepté : enregistrez la
+présence et remplissez le dossier à chacune. Votre part est comptée séance par séance.
 
 ## Sans réseau
 
