@@ -23,7 +23,7 @@ Les règles d'un pays se règlent dans **Réglages**, sans nouvelle version des 
 | Praticiens et admission      | Niveaux et soins permis, pièces exigées, test, préavis.                                                                                              |
 | Comptes de proches           | Qui peut gérer un compte, pièces demandées, âge de la majorité, notifications, accès gardé ou non après la remise.                                   |
 | Contenus médicaux et textes  | Signes d'alerte, canevas, codes d'ordonnance, textes juridiques, contacts.                                                                           |
-| Notifications                | Alertes actives, ordre des canaux, attente avant repli, modèles de messages.                                                                         |
+| Notifications                | Alertes actives, alertes que chacun peut couper pour soi, ordre des canaux, attente avant repli, modèles de messages.                                |
 | Sécurité, données et exports | Codes de vérification, conservation des données, exports.                                                                                            |
 
 ## Avant d'ouvrir un pays

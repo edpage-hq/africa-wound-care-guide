@@ -23,7 +23,7 @@ The rules of a country are set in **Settings**, without a new version of the app
 | Practitioners and admission     | Levels and care allowed, required documents, test, notice.                                                                           |
 | Relatives' accounts             | Who can manage an account, documents asked for, age of majority, notifications, access kept or not after the handover.               |
 | Medical content and texts       | Warning signs, templates, prescription codes, legal texts, contacts.                                                                 |
-| Notifications                   | Active alerts, channel order, delay before fallback, message templates.                                                              |
+| Notifications                   | Active alerts, alerts each person can turn off for themselves, channel order, delay before fallback, message templates.              |
 | Security, data and exports      | Verification codes, data retention, exports.                                                                                         |
 
 ## Before opening a country

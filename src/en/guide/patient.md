@@ -17,7 +17,21 @@ the number, a six-digit code arrives on WhatsApp; if it cannot get there, it is 
 In your profile:
 
 - **My devices** lists the signed-in phones; **Remove** signs one out.
-- **Receive my messages on WhatsApp** gives or withdraws your consent.
+- **Phone**: **Verify my number** sends you a code on WhatsApp.
+- **Notifications** sets the messages you receive.
+
+## Choose your notifications
+
+In your profile, tap **Notifications**:
+
+- **Receive my messages on WhatsApp** gives your consent, once your number is verified. You can
+  withdraw it at any time.
+- **Phone notifications** says whether your phone allows them. Tap the line to change it.
+- **Email** is used when a message could not reach you another way. It cannot be turned off.
+- **Messages you can turn off** lists those your country makes optional, such as **Appointment
+  reminders**. This part is not shown when there is none.
+
+Codes, requests, cancellations, changes of date, disputes and urgent messages cannot be turned off.
 
 ## Request care
 
@@ -128,6 +142,9 @@ Only Africa Wound Care sees these documents.
 Tap **Use this account**. Their name stays at the top of the screen: requests, payments,
 appointments and records are then theirs. **My account** takes you back to yours. Their address,
 number and password are not open to you. The practitioner sees who manages the account.
+
+Your notification choices apply to you only: they do not change what the patient or their other
+relatives receive.
 
 ### End the access
 
