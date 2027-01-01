@@ -77,12 +77,29 @@ session** stops only one. Both ask for a reason.
   aggregator. **To recover from practitioners** lists care refunded after it was paid out: the amount is
   deducted from the next payouts by itself. If the practitioner gives it back directly, choose **Mark as
   given back**.
+- **Refunds to send**, in **Finance**: see [below](#send-a-refund).
 - **Accounting exports**: download the journal or the transactions, or create a read token. The
   token is shown once.
 
 <p>
   <img :src="withBase('/images/app/console-exports-en.png')" alt="Accounting exports" width="640" />
 </p>
+
+### Send a refund
+
+When the payment aggregator does not refund by itself, the platform works out the amounts to give back
+and lists them in **Finance**, under **Refunds to send**. The menu shows how many are waiting.
+
+1. Send the amount shown to the number given, on the same network: it is the one that paid, not always
+   the patient's. The platform does not send the money for you.
+2. Enter the **transfer reference** given by the operator.
+3. Choose **Mark as sent**. The patient then sees the refund as done, and the accounting entries are
+   recorded.
+
+Mark a refund only once the money is gone: it can no longer be changed afterwards. If it waits too
+long, it is flagged **Late** and the administrators get an alert; the delay is set in **Settings**.
+These transfers made by hand are not compared with the aggregator's statement: keep the proof of each
+one.
 
 ## Follow-up
 
