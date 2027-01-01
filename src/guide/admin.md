@@ -77,12 +77,29 @@ Cette page montre les séries de pansements proposées par les praticiens et l'�
   l'agrégateur de paiement. **À récupérer auprès des praticiens** liste les soins remboursés après leur
   versement : la somme se déduit seule des prochains reversements. Si le praticien vous la rend
   directement, choisissez **Marquer comme rendu**.
+- **Remboursements à envoyer**, dans **Finances** : voir [ci-dessous](#envoyer-un-remboursement).
 - **Exports comptables** : téléchargez le journal d'écritures ou les transactions, ou créez un
   jeton d'accès en lecture. Le jeton n'est affiché qu'une fois.
 
 <p>
   <img :src="withBase('/images/app/console-exports-fr.png')" alt="Exports comptables" width="640" />
 </p>
+
+### Envoyer un remboursement
+
+Quand l'agrégateur de paiement ne rembourse pas lui-même, la plateforme calcule les sommes à rendre et
+les liste dans **Finances**, sous **Remboursements à envoyer**. Le menu indique combien attendent.
+
+1. Envoyez la somme affichée au numéro indiqué, sur le même réseau : c'est celui qui a payé, pas
+   toujours celui du patient. La plateforme n'envoie pas l'argent à votre place.
+2. Saisissez la **référence du transfert** donnée par l'opérateur.
+3. Choisissez **Marquer comme envoyé**. Le patient voit alors son remboursement comme effectué, et les
+   écritures comptables sont passées.
+
+Ne marquez un remboursement qu'une fois l'argent parti : il ne se modifie plus ensuite. S'il attend
+trop longtemps, il est signalé **En retard** et les administrateurs reçoivent une alerte ; le délai se
+règle dans **Réglages**. Ces envois faits à la main ne sont pas comparés au relevé de l'agrégateur :
+gardez la preuve de chaque transfert.
 
 ## Suivi
 

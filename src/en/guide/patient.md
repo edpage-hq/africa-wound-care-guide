@@ -57,9 +57,30 @@ consultation on the platform.
 
 ## Pay
 
-The practitioner accepts your request first. You then pay from the appointment, by mobile money
-or card, before the deadline shown; otherwise the request is cancelled. **My payments** shows
-their state and the receipts. A balance due is paid before any new request.
+The practitioner accepts your request first. You then pay from the appointment, before the deadline
+shown; otherwise the request is cancelled. The app offers the payment methods available in your
+country.
+
+By mobile money:
+
+1. Tap **Pay**, then choose your network, for example Flooz or TMoney.
+2. Check the number to debit. It may differ from yours, if a relative pays for you.
+3. Tap **Request the payment**.
+4. Approve the request received on that phone with the mobile money secret code. The app shows the
+   result as soon as the payment is confirmed.
+
+Never give this code: Africa Wound Care will not ask you for it, in the app, by message or by phone.
+
+If the request is cancelled or expires, you can pay again. If the number was wrong, wait for the
+request to expire, then start again.
+
+**My payments** shows the state of each payment and the receipts. A balance due is paid before any new
+request.
+
+### Getting a refund
+
+Africa Wound Care may send a refund by hand, to the number that paid, so it is not always immediate.
+**My payments** shows **Refund under way**, then **Refunded** once the money is sent.
 
 ## On the day
 

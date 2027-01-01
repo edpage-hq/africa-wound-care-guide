@@ -61,9 +61,31 @@ d'avoir déjà consulté sur la plateforme.
 
 ## Payer
 
-Le praticien doit d'abord accepter votre demande. Vous payez ensuite depuis le rendez-vous, par
-mobile money ou carte, avant la date limite affichée ; sinon la demande est annulée. **Mes
-paiements** donne le suivi et les reçus. Un solde dû se règle avant toute nouvelle demande.
+Le praticien doit d'abord accepter votre demande. Vous payez ensuite depuis le rendez-vous, avant la
+date limite affichée ; sinon la demande est annulée. L'application propose les moyens de paiement
+disponibles dans votre pays.
+
+Par mobile money :
+
+1. Touchez **Payer**, puis choisissez votre réseau, par exemple Flooz ou TMoney.
+2. Vérifiez le numéro à débiter. Il peut être différent du vôtre, si un proche paie pour vous.
+3. Touchez **Demander le paiement**.
+4. Validez la demande reçue sur ce téléphone avec le code secret mobile money. L'application affiche
+   le résultat dès que le paiement est confirmé.
+
+Ne donnez jamais ce code : Africa Wound Care ne vous le demandera pas, ni dans l'application, ni par
+message, ni par téléphone.
+
+Si la demande est annulée ou expire, vous pouvez payer à nouveau. Si vous vous êtes trompé de numéro,
+attendez qu'elle expire, puis recommencez.
+
+**Mes paiements** donne le suivi et les reçus. Un solde dû se règle avant toute nouvelle demande.
+
+### Être remboursé
+
+Un remboursement peut être envoyé à la main par Africa Wound Care, sur le numéro qui a payé : il
+n'est donc pas toujours immédiat. **Mes paiements** indique **Remboursement en cours**, puis
+**Remboursé** une fois la somme envoyée.
 
 ## Le jour du soin
 
